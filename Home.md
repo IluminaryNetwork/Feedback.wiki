@@ -7,7 +7,7 @@
 This document is a draft - nothing here is final or set in stone. 
 It’s meant to serve as a foundation for discussion, a shared starting point that helps us explore ideas, challenge assumptions, and build something truly fun and unique together. 
 The goal isn’t perfection, but collaboration: shaping this concept into the best version it can be through open conversation and creative iteration.
-The roguelite mode isn't meant to replace the current one (at least in the near future), but to exist in addition to it (even though they probably have seperate characters).
+`The roguelite mode isn't meant to replace the current one (at least in the near future), but to exist in addition to it (even though they probably have seperate characters).`
 
 ---
 
