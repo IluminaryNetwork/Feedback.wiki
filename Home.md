@@ -394,6 +394,6 @@ Each player owns a personal island with a shop
 
 ## 20. Final words
 
-- @Robby I hope this is a solid baseline for discussions and you are satisfied with my work <3
+- @Robby I hope this is a solid baseline for discussions and you are satisfied with my work. Thanks for holding me accountable <3
 
 ---
