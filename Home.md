@@ -6,8 +6,7 @@
 ---
 
 ## 1. Overview
-🎯 **Target:**  
-`To create a **persistent multiplayer roguelite** within Minecraft where dungeon progression and creative [Shop](#7-shop-system) management coexist — encouraging both **combat mastery** and **player creativity**.`
+`🎯 Target: Create a persistent multiplayer roguelite inside Minecraft where dungeon progression and creative shop management coexist — encouraging both combat mastery and player creativity.`
 
 A **Roguelite Minecraft server** combining **action dungeon crawling** and **shop management**.  
 Players explore procedurally designed [Dungeons](#3-dungeon-systems), collect loot and crafting materials, and return to their [Shop](#7-shop-system) on their personal island to craft, sell, and upgrade.  
@@ -16,13 +15,12 @@ Progression occurs through **crafting**, **selling**, and **upgrading equipment*
 **Genre:** Roguelite / Dungeon Crawler / Shop Simulation  
 **Platform:** Minecraft Java Server  
 **Perspective:** First or third person  
-**Core Systems:** Combat, Crafting, Economy, Player Island, Procedural Dungeons
+**Core Systems:** Combat, Crafting, Economy, Player Island, Procedural Dungeons  
 
 ---
 
 ## 2. Core Concept & Gameplay Loop
-🎯 **Target:**  
-To introduce players into the roguelite mechanics gradually — starting with exploration and culminating in full economic freedom and dungeon mastery.
+`🎯 Target: Introduce players to roguelite mechanics gradually — starting with exploration and culminating in full economic freedom and dungeon mastery.`
 
 ### 2.1 Core Loop
 1. Enter [Dungeon](#3-dungeon-systems)  
@@ -30,7 +28,7 @@ To introduce players into the roguelite mechanics gradually — starting with ex
 3. Return to [Shop](#7-shop-system)  
 4. Craft → sell → earn [Coins](#6-economy--resources)  
 5. Buy upgrades ([Equipment](#101-equipment-upgrades), [Shop](#7-shop-system), [Production](#83-production-station))  
-6. Progress to harder [Districts](#33-districts-initial)
+6. Progress to harder [Districts](#33-districts-initial)  
 
 ### 2.2 Game Progression
 - Start in **Lobby**  
@@ -41,8 +39,7 @@ To introduce players into the roguelite mechanics gradually — starting with ex
 ---
 
 ## 3. Dungeon Systems
-🎯 **Target:**  
-To create **short, intense combat sessions** with escalating difficulty and high-risk/high-reward decisions within Minecraft’s mechanics.
+`🎯 Target: Create short, intense combat sessions with escalating difficulty and high-risk/high-reward choices fitting Minecraft’s mechanics.`
 
 ### 3.1 Structure
 - Each **Run** = 4 floors  
@@ -51,8 +48,8 @@ To create **short, intense combat sessions** with escalating difficulty and high
   - **Return home:** keep loot  
   - **Continue:** risk losing everything  
 - Death = lose all loot  
-- Increasing difficulty and rewards per floor  
-- No passive regeneration — **Health** is a core resource  
+- Difficulty and rewards increase per floor  
+- No passive regeneration — health is a limited resource  
 
 ### 3.2 Dungeon Flow
 - Procedurally generated rooms: combat, challenge, treasure  
@@ -72,8 +69,7 @@ To create **short, intense combat sessions** with escalating difficulty and high
 ---
 
 ## 4. Combat & Player Systems
-🎯 **Target:**  
-To enable **build diversity and player expression**, rewarding both experimentation and skillful combat.
+`🎯 Target: Enable build diversity and player expression, rewarding both experimentation and skillful combat.`
 
 ### 4.1 Weapons
 - Types: Dagger, Sword, Hammer/Axe, Bow, Gun, Staff  
@@ -105,8 +101,7 @@ To enable **build diversity and player expression**, rewarding both experimentat
 ---
 
 ## 5. Bosses & Challenges
-🎯 **Target:**  
-To serve as **progression checkpoints** testing combat skill, resource management, and player builds.
+`🎯 Target: Serve as progression checkpoints testing combat skill, resource management, and player builds.`
 
 - Each district ends with a **Boss**  
 - Option to leave before fight (lose 50% loot)  
@@ -117,8 +112,7 @@ To serve as **progression checkpoints** testing combat skill, resource managemen
 ---
 
 ## 6. Economy & Resources
-🎯 **Target:**  
-To establish a **multi-layered economy** balancing short-term (Souls), long-term (Coins), and cosmetic (Rubies) motivation.
+`🎯 Target: Establish a multi-layered economy balancing short-term (Souls), long-term (Coins), and cosmetic (Rubies) motivation.`
 
 | Currency | Use | Source | Persistence |
 |-----------|-----|--------|-------------|
@@ -128,13 +122,12 @@ To establish a **multi-layered economy** balancing short-term (Souls), long-term
 | **Tickets** | Raffle | Vases | Persistent |
 | **Rune Shards** | Upgrade [Runes](#102-runes) | Bosses | Persistent |
 
-**Scrap:** removed (legacy currency)
+**Scrap:** removed (legacy currency)  
 
 ---
 
 ## 7. Shop System
-🎯 **Target:**  
-To create a **player-driven economy loop** combining crafting, selling, and creative management.
+`🎯 Target: Create a player-driven economy loop combining crafting, selling, and creative management.`
 
 ### 7.1 Overview
 Each player owns a personal island with:
@@ -165,13 +158,12 @@ Each player owns a personal island with:
 
 ### 7.5 Raffle
 - Uses [Tickets](#6-economy--resources)  
-- Rewards: rare items, including [Artifacts](#103-artifacts)
+- Rewards: rare items, including [Artifacts](#103-artifacts)  
 
 ---
 
 ## 8. Crafting & Production
-🎯 **Target:**  
-To add **depth and long-term progression** through planned production and resource management.
+`🎯 Target: Add depth and long-term progression through planned production and resource management.`
 
 ### 8.1 Materials
 - No attributes (e.g. spider eye, iron bar)  
@@ -193,7 +185,7 @@ To add **depth and long-term progression** through planned production and resour
   - Support for advanced materials  
 - Crafting types:
   - **Simple:** random attributes  
-  - **Mastercrafted:** chosen attributes (extra cost/time)
+  - **Mastercrafted:** chosen attributes (extra cost/time)  
 
 ### 8.4 Garden
 - Grow seeds into crafting ingredients  
@@ -205,8 +197,7 @@ To add **depth and long-term progression** through planned production and resour
 ---
 
 ## 9. Shop Customization & Decor
-🎯 **Target:**  
-To connect **progression and personalization**, rewarding creativity alongside efficiency.
+`🎯 Target: Connect progression and personalization, rewarding creativity alongside efficiency.`
 
 ### 9.1 Decorations
 - Functional & decorative  
@@ -225,8 +216,7 @@ To connect **progression and personalization**, rewarding creativity alongside e
 ---
 
 ## 10. Progression Systems
-🎯 **Target:**  
-To give players meaningful permanent advancement complementing temporary in-run boosts.
+`🎯 Target: Provide meaningful permanent advancement complementing temporary in-run boosts.`
 
 ### 10.1 Equipment Upgrades
 - Upgrade weapons/armor with [Coins](#6-economy--resources) & [Materials](#81-materials)  
@@ -251,13 +241,12 @@ To give players meaningful permanent advancement complementing temporary in-run 
 - **Active:** one-time effects (e.g. revive all players, lightning strike)  
 - **Passive:** ongoing buffs  
 - Upgradable (risk of destruction)  
-- Stored in **Artifact Pouch**
+- Stored in **Artifact Pouch**  
 
 ---
 
 ## 11. Dungeon Power System
-🎯 **Target:**  
-To increase replayability through self-imposed difficulty and competition.
+`🎯 Target: Increase replayability through self-imposed difficulty and competitive progression.`
 
 - Unlocked after first full clear  
 - Add modifiers:
@@ -271,8 +260,7 @@ To increase replayability through self-imposed difficulty and competition.
 ---
 
 ## 12. Missions & Achievements
-🎯 **Target:**  
-To motivate engagement and reward mastery beyond grind loops.
+`🎯 Target: Motivate engagement and reward mastery beyond grinding loops.`
 
 - Example objectives:
   - Kill 25 slimes in <10s  
@@ -283,12 +271,11 @@ To motivate engagement and reward mastery beyond grind loops.
 ---
 
 ## 13. Multiplayer & Preparation
-🎯 **Target:**  
-To streamline cooperative play and reinforce team planning.
+`🎯 Target: Streamline cooperative play and reinforce team coordination.`
 
 ### 13.1 Preparation Room
 - Party leader starts adventure  
-- All teleported to staging area  
+- Group teleported to staging area  
 - Select:
   - Weapon  
   - Armor  
@@ -302,8 +289,7 @@ To streamline cooperative play and reinforce team planning.
 ---
 
 ## 14. Healing & Survival
-🎯 **Target:**  
-To make health a **strategic resource** that reinforces tension and deliberate choices.
+`🎯 Target: Make health a strategic resource that reinforces tension and player skill.`
 
 - No passive regeneration  
 - No healing items  
@@ -312,8 +298,7 @@ To make health a **strategic resource** that reinforces tension and deliberate c
 ---
 
 ## 15. Cosmetics
-🎯 **Target:**  
-To offer **personal expression** and long-term, non-power-based rewards.
+`🎯 Target: Offer personal expression and long-term non-power rewards.`
 
 - Weapon skins  
 - Armor skins  
@@ -323,8 +308,7 @@ To offer **personal expression** and long-term, non-power-based rewards.
 ---
 
 ## 16. Lobby & Storage
-🎯 **Target:**  
-To centralize progression, rewards, and persistence between runs.
+`🎯 Target: Centralize progression, rewards, and persistence between runs.`
 
 ### 16.1 Lobby Crate
 - Unlockable with keys found in [Dungeons](#3-dungeon-systems)  
@@ -336,8 +320,7 @@ To centralize progression, rewards, and persistence between runs.
 ---
 
 ## 17. Removed / Deprecated Systems
-🎯 **Target:**  
-To simplify gameplay by removing redundant or unused mechanics.
+`🎯 Target: Simplify gameplay by removing redundant or unused mechanics.`
 
 - **Scrap:** removed  
 - **Rings/Necklaces:** replaced with:
@@ -347,26 +330,24 @@ To simplify gameplay by removing redundant or unused mechanics.
 ---
 
 ## 18. Design Constraints & Notes
-🎯 **Target:**  
-To maintain **fairness, pacing, and performance** on a multiplayer Minecraft server.
+`🎯 Target: Maintain fairness, pacing, and server performance in a multiplayer Minecraft environment.`
 
 - Each item in a stack has a unique UUID  
 - Trades only valid if equal value (anti-boosting)  
 - Must follow upgrade paths  
-- Selling time should never depend on AFK  
-- One [Run](#3-dungeon-systems) shouldn’t provide excessive permanent progress  
+- Selling time should never rely on AFK  
+- A single [Run](#3-dungeon-systems) shouldn’t yield excessive permanent progress  
 - Enemy waves are predesigned, not random  
 
 ---
 
 ## 19. TODO / Open Design Questions
-🎯 **Target:**  
-To identify open systems for upcoming design sprints.
+`🎯 Target: Identify open systems for upcoming design sprints.`
 
 - Visibility of room rewards?  
 - Definition of “room” in Pyramid district?  
 - How do admin rewards (helmets) work?  
-- [Gemstones](#6-economy--resources):  
+- Gemstones:
   - Socket chance-based  
   - Break after X hits  
 - Role of skill points / XP / perks?  
@@ -375,8 +356,7 @@ To identify open systems for upcoming design sprints.
 ---
 
 ## 20. Inspirations
-🎯 **Target:**  
-To draw design lessons from proven roguelite and management games.
+`🎯 Target: Capture the replayability of roguelites, the progression of shop sims, and the creativity of Minecraft.`
 
 - *Moonlighter*  
 - *Hades*  
@@ -386,8 +366,7 @@ To draw design lessons from proven roguelite and management games.
 ---
 
 ## 21. Author Notes
-🎯 **Target:**  
-To finalize this GDD as a foundation for plugin development and server architecture.
+`🎯 Target: Finalize this GDD as a foundation for plugin development and server implementation.`
 
 Next Steps:
 - Add balancing data (timers, costs, sell multipliers)  
