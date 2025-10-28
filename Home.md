@@ -1,113 +1,118 @@
-# 🧩 Game Design Document (GDD)
-
-## Title
-**[WORKING TITLE] – Roguelite Shopkeeper: A Minecraft Server Experience**
+# 🧩 Game Design Document, Iluminary 1.1
+`🎯 Target: Drastically increase replayability and late game content / difficulty. Capture the replayability of roguelites, the progression of shop sims, and the creativity of Minecraft.`
 
 ---
 
 ## 1. Overview
-`🎯 Target: Create a persistent multiplayer roguelite inside Minecraft where dungeon progression and creative shop management coexist — encouraging both combat mastery and player creativity.`
 
-A **Roguelite Minecraft server** combining **action dungeon crawling** and **shop management**.  
-Players explore procedurally designed [Dungeons](#3-dungeon-systems), collect loot and crafting materials, and return to their [Shop](#7-shop-system) on their personal island to craft, sell, and upgrade.  
-Progression occurs through **crafting**, **selling**, and **upgrading equipment**, the shop, and production facilities.
-
-**Genre:** Roguelite / Dungeon Crawler / Shop Simulation  
-**Platform:** Minecraft Java Server  
-**Perspective:** First or third person  
-**Core Systems:** Combat, Crafting, Economy, Player Island, Procedural Dungeons  
+A **Roguelite** combining **action dungeon crawling** and **shop management**.  
+Players explore procedurally generated [Dungeons](#3-dungeon-systems), collect loot, and return to their [Shop](#7-shop-system) on their personal island to craft, sell, and upgrade.  
 
 ---
 
 ## 2. Core Concept & Gameplay Loop
-`🎯 Target: Introduce players to roguelite mechanics gradually — starting with exploration and culminating in full economic freedom and dungeon mastery.`
+`🎯 Target: Introduce players to roguelite mechanics gradually, starting with exploration and culminating in full economic freedom and dungeon mastery.`
 
 ### 2.1 Core Loop
 1. Enter [Dungeon](#3-dungeon-systems)  
 2. Fight mobs, open chests → collect [Materials](#81-materials) & [Products](#82-products)  
 3. Return to [Shop](#7-shop-system)  
 4. Craft → sell → earn [Coins](#6-economy--resources)  
-5. Buy upgrades ([Equipment](#101-equipment-upgrades), [Shop](#7-shop-system), [Production](#83-production-station))  
+5. Buy upgrades ([Equipment](#91-equipment-upgrades), [Shop](#7-shop-system), [Workshop](#83-workshop))  
 6. Progress to harder [Districts](#33-districts-initial)  
 
-### 2.2 Game Progression
+### 2.2 Starting Phase
 - Start in **Lobby**  
-- Tutorial district introduces systems  
-- Earn coins by selling to **Pius**  
-- Purchase and unlock personal [Shop](#7-shop-system) to continue progression  
+- **Tutorial** introduces core systems  
+- Early dungeons are easy (Tutorial Districts)  
+- Goal: Sell to [Pius](#7-shop-system) to earn enough money to buy your own [Shop](#7-shop-system)  
+- Owning a [Shop](#7-shop-system) allows selling at better prices  
+- Owning a [Shop](#7-shop-system) unlocks access to the **real roguelite**
 
 ---
 
 ## 3. Dungeon Systems
-`🎯 Target: Create short, intense combat sessions with escalating difficulty and high-risk/high-reward choices fitting Minecraft’s mechanics.`
+`🎯 Target: Create short, intense combat sessions with escalating difficulty and high-risk/high-reward choices.`
 
 ### 3.1 Structure
 - Each **Run** = 4 floors  
 - Boss after each floor  
-- Post-boss options:
-  - **Return home:** keep loot  
-  - **Continue:** risk losing everything  
+- Pre-boss option:  
+  , **Return home:** lose 50% of all found loot  
+- Post-boss options:  
+  , **Return home:** keep loot  
+  , **Continue:** risk losing everything  
 - Death = lose all loot  
 - Difficulty and rewards increase per floor  
-- No passive regeneration — health is a limited resource  
+- No passive regeneration, health is a limited resource  
 
-### 3.2 Dungeon Flow
-- Procedurally generated rooms: combat, challenge, treasure  
-- Some contain **Mini-Bosses** or special conditions  
-- Rewards include [Souls](#6-economy--resources), [Artifacts](#103-artifacts), and [Runes](#102-runes)
-
-### 3.3 Districts (Initial)
+### 3.2 Districts (Initial)
 - Castle II  
 - Pyramid I  
 - Castle III  
 - Pyramid II  
 
+### 3.3 Dungeon Room Rewards
+**To keep:**  
+- Chests (products)  
+- Rubies  
+- Artifacts (rare)  
+
+**Only for run:**  
+- Souls  
+- Heart Container (+max HP)  
+- Energy Container (+max energy)  
+- Spells  
+- Spell Upgrades  
+- Abilities  
+- Ability Upgrades  
+
 ### 3.4 Dungeon Shop
 - Mid-run shop using [Souls](#6-economy--resources)  
-- Sells temporary boosts and rewards  
+- Sells instant-healing and [Room Rewards](#33-dungeon-room-rewards)  
 
 ---
 
-## 4. Combat & Player Systems
+## 4. Combat Systems
 `🎯 Target: Enable build diversity and player expression, rewarding both experimentation and skillful combat.`
 
 ### 4.1 Weapons
-- Types: Dagger, Sword, Hammer/Axe, Bow, Gun, Staff  
+- There are several types: Dagger, Sword, Hammer/Axe, Bow, Gun, Staff  
 - Chosen pre-run  
-- **Melee:** counter ability  
-- **Ranged:** short teleport on attack  
-- Upgradeable with [Coins](#6-economy--resources) and [Materials](#81-materials) → adds [Rune](#102-runes) slots  
+- **Melee:** weapons have different counter abilities and attack speeds  
+- **Ranged:** weapons have short teleport (in input direction) on left-click and different attack patterns  
+- Upgradeable with [Coins](#6-economy--resources) and [Materials](#81-materials) → adds [Rune](#92-runes) slots  
 
 ### 4.2 Armor
 - Types: Berserker, Iron, etc.  
 - Unlocked via [Missions](#12-missions--achievements)  
-- Each has specific traits (e.g. 20% damage reduction, -10% dealt damage)  
-- Shares a [Rune](#102-runes) slot pool  
+- Each has specific traits (e.g. 20% damage reduction, but -10% dealt damage, etc.)  
+- Armor is only a single piece (since armor should share a single [Rune](#92-runes) slot pool)
 
-### 4.3 Spells (Passive)
+### 4.3 Blessing (Passive)
 - Temporary, found during [Run](#3-dungeon-systems)  
 - Lost afterward  
-- Examples:
-  - Enemies explode on death  
-  - Poison cloud aura  
-  - +20% dealt / +10% received damage  
-  - Frostbite, Burn, Crit bonus  
+- Examples:  
+  , Enemies explode on death  
+  , Poison cloud aura around the player  
+  , +20% dealt / +10% received damage  
+  , Frostbite, Burn, Crit bonus  
 
 ### 4.4 Abilities (Active)
-- Unlocked via [Achievements](#12-missions--achievements), events, or [Dungeon Power](#11-dungeon-power-system)  
+- Initially unlocked via [Achievements](#12-missions--achievements), events, or [Dungeon Power](#11-dungeonpower)  
 - Found and upgraded in runs  
 - Lost afterward  
 
 ---
 
-## 5. Bosses & Challenges
+## 5. Bosses
 `🎯 Target: Serve as progression checkpoints testing combat skill, resource management, and player builds.`
 
 - Each district ends with a **Boss**  
 - Option to leave before fight (lose 50% loot)  
-- First defeat per [Dungeon Power](#11-dungeon-power-system) → [Rune Shard](#6-economy--resources)  
-- Subsequent wins → [Coins](#6-economy--resources)  
-- Drop rare loot chest  
+- First boss defeat per [Dungeon Power](#11-dungeonpower) → [Rune Shard](#93-rune-shards)  
+- Subsequent wins (on same or lower [Dungeon Power](#11-dungeonpower)) → [Coins](#6-economy--resources)  
+- Drops rare loot chest  
 
 ---
 
@@ -116,26 +121,31 @@ Progression occurs through **crafting**, **selling**, and **upgrading equipment*
 
 | Currency | Use | Source | Persistence |
 |-----------|-----|--------|-------------|
-| **Coins (Taler)** | Progression, upgrades | Selling loot | Persistent |
-| **Souls** | In-run shop currency | Mobs, rooms | Lost after run |
-| **Rubies** | Cosmetic unlocks | Vases, rewards | Persistent |
+| **Coins** | Progression, [Shop-Upgrades](#77-shop-upgrades) | Selling [Materials](#81-materials), [Products](#82-products) | Persistent |
+| **Souls** | In-run shop currency | Mobs, [Room Rewards](#33-dungeon-room-rewards) | Lost after run |
+| **Rubies** | Cosmetic unlocks | Vases, Chests, Raffle | Persistent |
 | **Tickets** | Raffle | Vases | Persistent |
-| **Rune Shards** | Upgrade [Runes](#102-runes) | Bosses | Persistent |
 
 **Scrap:** removed (legacy currency)  
+
+### 6.1 Raffle
+- Uses [Tickets](#6-economy--resources)  
+- Rewards: rare items, including [Artifacts](#94-artifacts)  
 
 ---
 
 ## 7. Shop System
-`🎯 Target: Create a player-driven economy loop combining crafting, selling, and creative management.`
+`🎯 Target: Create a progression layer where players can express themselves and own something. Connect progression and personalization, rewarding creativity alongside efficiency.`
 
 ### 7.1 Overview
-Each player owns a personal island with:
-- **Shop** (NPC sales)
-- [Production Station](#83-production-station)
-- [Garden](#84-garden)
-- **Storage**
-- [Decorations](#91-decorations) & [Customization](#92-customization)
+Each player owns a personal island with a shop  
+- Players can sell [Materials](#81-materials) and [Products](#82-products) at [Shop Sales Slots](#73-shop-sales-slots)  
+- NPCs offer [Quests](#74-npc-quests)  
+- [Workshop](#83-workshop) ([Materials](#81-materials) → [Products](#82-products))  
+- [Garden](#84-garden)  
+- **Display cases** for showing off rare items (players can still use them)  
+- **Storage**  
+- [Decorations](#75-decorations) & [Customization](#76-customization)  
 
 ### 7.2 Sales Options
 
@@ -144,7 +154,7 @@ Each player owns a personal island with:
 | **Pius** | 25% | Instant | Lobby | Default |
 | **Shop** | 100% | Timed | Player island | Unlockable |
 | **Pocket Mimic** | 10% | Instant | Dungeon | Unlockable |
-| **Quest** | 500% | Instant | Shop | NPC-requested only |
+| **Quest** | 500% | Instant | Shop | NPC-requested [Products](#82-products) only |
 
 ### 7.3 Shop Sales Slots
 - Place item on table → auto-sells over time  
@@ -153,12 +163,31 @@ Each player owns a personal island with:
 ### 7.4 NPC Quests
 - NPC requests specific [Product](#82-products)  
 - Example: “Sleeping Potion (≥1:00 duration)”  
-- Crafted or found items can complete requests  
-- Timer affected by [Decorations](#91-decorations)
+- Can be found in dungeons or crafted at the [Workshop](#83-workshop)  
+- Quest timer affected by [Shop-Decorations](#75-decorations)  
 
-### 7.5 Raffle
-- Uses [Tickets](#6-economy--resources)  
-- Rewards: rare items, including [Artifacts](#103-artifacts)  
+### 7.5 Decorations
+- Functional & decorative  
+- Placed in predesigned slots in shop  
+- Provide bonuses:  
+  , More [NPC Quests](#74-npc-quests)  
+  , Longer patience timers  
+  , Boosts for certain [Products](#82-products)  
+- Found in [Dungeons](#3-dungeon-systems) or via [Missions](#12-missions--achievements)  
+
+### 7.6 Customization
+- Build freely on island (not in shop cuboid, fixed shop footprint)  
+- Edit shop exterior (walls, design)  
+- Unlockable blocks and models  
+
+### 7.7 Shop Upgrades
+- More sales slots  
+- Slot quality (higher value multiplier)  
+- More NPC waiting spots  
+- Increased NPC patience (via decorations)  
+- More display cases  
+- Improve production stations  
+- Increased storage capacity  
 
 ---
 
@@ -167,128 +196,112 @@ Each player owns a personal island with:
 
 ### 8.1 Materials
 - No attributes (e.g. spider eye, iron bar)  
-- Used in [Production Station](#83-production-station)  
-- Found in [Dungeons](#3-dungeon-systems)
+- Used in [Workshop](#83-workshop)  
+- Found in [Dungeons](#3-dungeon-systems)  
 
 ### 8.2 Products
 - Items with attributes (duration, quality, effects)  
 - Used for [Quests](#74-npc-quests) or sold for profit  
-- Crafted or found in chests  
+- Crafted at [Workshop](#83-workshop) or found in chests  
 
-### 8.3 Production Station
+### 8.3 Workshop
 - Converts [Materials](#81-materials) → [Products](#82-products)  
-- Time-based crafting (seconds → minutes)  
-- Players can act while crafting  
-- Upgrades unlock:
-  - New items  
-  - Sub-stations: Alchemy, Magic, Smithing, Cooking  
-  - Support for advanced materials  
-- Crafting types:
-  - **Simple:** random attributes  
-  - **Mastercrafted:** chosen attributes (extra cost/time)  
+- Time-based crafting  
+- Players can act (play dungeons etc.) while crafting  
+- Workshop is upgradable:  
+  , New recipes for [Products](#82-products)  
+  , New Sub-stations: Alchemy, Magic, Smithing, Cooking  
+  , Support for advanced materials  
+- Crafting types:  
+  , **Simple:** random attributes  
+  , **Mastercrafted:** chosen attributes (extra cost/time)  
 
 ### 8.4 Garden
 - Grow seeds into crafting ingredients  
-- Upgrades:
-  - Multiple crop slots  
-  - Faster growth  
-  - Auto-watering  
+- Upgrades:  
+  , Multiple crop slots  
+  , Faster growth  
+  , Auto-watering  
 
 ---
 
-## 9. Shop Customization & Decor
-`🎯 Target: Connect progression and personalization, rewarding creativity alongside efficiency.`
-
-### 9.1 Decorations
-- Functional & decorative  
-- Provide bonuses:
-  - More [NPC Quests](#74-npc-quests)  
-  - Longer patience timers  
-  - Boosts for certain [Products](#82-products)  
-- Found in [Dungeons](#3-dungeon-systems) or via [Missions](#12-missions--achievements)
-
-### 9.2 Customization
-- Place decorations in slots  
-- Edit shop exterior (walls, design)  
-- Build freely on island (fixed shop footprint)  
-- Unlockable blocks and models  
-
----
-
-## 10. Progression Systems
+## 9. Progression Systems
 `🎯 Target: Provide meaningful permanent advancement complementing temporary in-run boosts.`
 
-### 10.1 Equipment Upgrades
+### 9.1 Equipment Upgrades
 - Upgrade weapons/armor with [Coins](#6-economy--resources) & [Materials](#81-materials)  
-- Adds [Rune](#102-runes) slots  
-- Armor uses shared slot pool  
+- Upgrade adds [Rune](#92-runes) sockets  
 
-### 10.2 Runes
+### 9.2 Runes
 - Socketable modifiers  
 - Not direct damage boosts  
-- Examples:
-  - +10% attack speed  
-  - +20% HP regen after boss  
-  - +25% pickup radius  
-  - +5% legendary spell chance  
+- Examples:  
+  , +10% attack speed  
+  , +20% HP regen after boss  
+  , +25% pickup radius  
+  , +5% legendary blessing chance  
 - Some exclusive to weapons/armor  
-- Require 1–4 slots  
-- Upgradable (I → II → III) with [Rune Shards](#6-economy--resources)  
+- Require 1–4 sockets  
+- Upgradable (I → II → III) with [Rune Shards](#93-rune-shards)  
 
-### 10.3 Artifacts
-- **Soulbound** items  
-- Carry into [Dungeons](#3-dungeon-systems)  
-- **Active:** one-time effects (e.g. revive all players, lightning strike)  
-- **Passive:** ongoing buffs  
+### 9.3 Rune Shards
+- First boss defeat per [Dungeon Power](#10-dungeonpower) → Rune Shard  
+- Rune Shards are used to upgrade runes (better effects, same required amount of sockets)  
+
+### 9.4 Artifacts
+- Rare **Soulbound** items only found in later districts  
+- Carry INTO [Dungeons](#3-dungeon-systems)  
+- Either **Active:** one-time effects (e.g. revive all players instantly, lightning strike all mobs)  
+- Or **Passive:** ongoing buffs  
 - Upgradable (risk of destruction)  
 - Stored in **Artifact Pouch**  
 
 ---
 
-## 11. Dungeon Power System
+## 10. DungeonPower™
 `🎯 Target: Increase replayability through self-imposed difficulty and competitive progression.`
 
 - Unlocked after first full clear  
-- Add modifiers:
-  - +10% monster damage  
-  - 7-minute limit per district  
-  - Bosses gain abilities  
-- Rewards scale with difficulty  
-- **PB** tracked per weapon type  
-- Lobby Leaderboards for PB & speedruns  
+- Add and freely combine modifiers:  
+  , +10% monster damage  
+  , 7-minute limit per district  
+  , Bosses gain abilities  
+- **Personal Best** tracked per weapon type  
+- Killing for the first time on a DungeonPower™ grants [Rune Shards](#93-rune-shards)  
+- Lobby Leaderboards for DungeonPower™ & speedrun at given DungeonPower™  
 
 ---
 
-## 12. Missions & Achievements
+## 11. Missions & Achievements
 `🎯 Target: Motivate engagement and reward mastery beyond grinding loops.`
 
-- Example objectives:
-  - Kill 25 slimes in <10s  
-  - Complete a dungeon with a friend  
-- Unlock:
-  - Weapons, armor, [Runes](#102-runes), cosmetics  
+- Example objectives:  
+  , Kill 25 slimes in <30s  
+  , Complete a dungeon with a friend  
+- Unlock:  
+  , Weapons, armor, [Runes](#92-runes), cosmetics  
 
 ---
 
-## 13. Multiplayer & Preparation
+## 12. Multiplayer & Preparation
 `🎯 Target: Streamline cooperative play and reinforce team coordination.`
 
-### 13.1 Preparation Room
+### 12.1 Preparation Room
 - Party leader starts adventure  
 - Group teleported to staging area  
-- Select:
-  - Weapon  
-  - Armor  
-  - [Artifacts](#103-artifacts)  
-- Set [Dungeon Power](#11-dungeon-power-system)  
+- Select:  
+  , Weapon  
+  , Armor  
+  , [Artifacts](#94-artifacts)  
+- Set [Dungeon Power](#10-dungeonpower)  
 - Dungeon generates when all ready  
 
-### 13.2 Scaling
+### 12.2 Scaling
 - Dungeon difficulty scales with player count  
 
 ---
 
-## 14. Healing & Survival
+## 13. Healing & Survival
 `🎯 Target: Make health a strategic resource that reinforces tension and player skill.`
 
 - No passive regeneration  
@@ -297,7 +310,7 @@ Each player owns a personal island with:
 
 ---
 
-## 15. Cosmetics
+## 14. Cosmetics
 `🎯 Target: Offer personal expression and long-term non-power rewards.`
 
 - Weapon skins  
@@ -307,71 +320,62 @@ Each player owns a personal island with:
 
 ---
 
-## 16. Lobby & Storage
-`🎯 Target: Centralize progression, rewards, and persistence between runs.`
+## 15. Lobby
 
-### 16.1 Lobby Crate
+### 15.1 Lobby Crate
 - Unlockable with keys found in [Dungeons](#3-dungeon-systems)  
 - Contains random loot  
 
-### 16.2 Storage
+### 15.2 Storage
 - Shared between [Shop](#7-shop-system) and Lobby  
+
+### 15.3 Equipment Upgrades
+- Bought in Lobby  
+
+### 15.4 Staging area
+- In Lobby  
 
 ---
 
-## 17. Removed / Deprecated Systems
+## 16. Removed / Deprecated Systems
 `🎯 Target: Simplify gameplay by removing redundant or unused mechanics.`
 
 - **Scrap:** removed  
-- **Rings/Necklaces:** replaced with:
-  - **Spellbook** (active spells)  
-  - **Artifact Pouch** (active [Artifacts](#103-artifacts))  
+- **Rings/Necklaces:** removed, slots used by other systems like  
+  , **Spellbook** (active spells)  
+  , **Artifact Pouch** (active [Artifacts](#94-artifacts))  
 
 ---
 
-## 18. Design Constraints & Notes
-`🎯 Target: Maintain fairness, pacing, and server performance in a multiplayer Minecraft environment.`
+## 17. Notes
 
-- Each item in a stack has a unique UUID  
+- Implement stackable items (each item in a stack has a unique UUID)  
 - Trades only valid if equal value (anti-boosting)  
 - Must follow upgrade paths  
 - Selling time should never rely on AFK  
-- A single [Run](#3-dungeon-systems) shouldn’t yield excessive permanent progress  
-- Enemy waves are predesigned, not random  
+- A single [Run](#3-dungeon-systems) shouldn’t yield excessive permanent progress (lucky run or playing with a max level friend)  
+- Enemy waves should be predesigned, not random  
 
 ---
 
-## 19. TODO / Open Design Questions
+## 18. TODO / Open Design Questions
 `🎯 Target: Identify open systems for upcoming design sprints.`
 
-- Visibility of room rewards?  
+- Visibility / Collection of room rewards?  
 - Definition of “room” in Pyramid district?  
-- How do admin rewards (helmets) work?  
-- Gemstones:
-  - Socket chance-based  
-  - Break after X hits  
+- Gemstones:  
+  , Socket chance-based  
+  , Break after X hits  
 - Role of skill points / XP / perks?  
 - Implementation of elemental damage types?  
 
 ---
 
-## 20. Inspirations
-`🎯 Target: Capture the replayability of roguelites, the progression of shop sims, and the creativity of Minecraft.`
+## 19. Inspirations
 
 - *Moonlighter*  
 - *Hades*  
 - *The Binding of Isaac*  
-- *Rogue Legacy*  
-
----
-
-## 21. Author Notes
-`🎯 Target: Finalize this GDD as a foundation for plugin development and server implementation.`
-
-Next Steps:
-- Add balancing data (timers, costs, sell multipliers)  
-- Define dungeon generation logic  
-- Outline NPC AI and behaviors  
-- Draft plugin structure and database schema  
+- *Dead Cells*  
 
 ---
