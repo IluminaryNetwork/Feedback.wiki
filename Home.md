@@ -3,6 +3,13 @@
 
 ---
 
+## 0. Preamble
+This document is a draft - nothing here is final or set in stone. 
+It’s meant to serve as a foundation for discussion, a shared starting point that helps us explore ideas, challenge assumptions, and build something truly fun and unique together. 
+The goal isn’t perfection, but collaboration: shaping this concept into the best version it can be through open conversation and creative iteration.
+
+---
+
 ## 1. Overview
 
 A **Roguelite** combining **action dungeon crawling** and **shop management**.  
@@ -382,5 +389,11 @@ Each player owns a personal island with a shop
 - *Hades*  
 - *The Binding of Isaac*  
 - *Dead Cells*  
+
+---
+
+## 20. Final words
+
+- @Robby I hope this is a solid baseline for discussions and you are satisfied with my work <3
 
 ---
