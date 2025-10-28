@@ -7,7 +7,7 @@
 
 ## 1. Overview
 🎯 **Target:**  
-To create a **persistent multiplayer roguelite** within Minecraft where dungeon progression and creative [Shop](#7-shop-system) management coexist — encouraging both **combat mastery** and **player creativity**.
+`To create a **persistent multiplayer roguelite** within Minecraft where dungeon progression and creative [Shop](#7-shop-system) management coexist — encouraging both **combat mastery** and **player creativity**.`
 
 A **Roguelite Minecraft server** combining **action dungeon crawling** and **shop management**.  
 Players explore procedurally designed [Dungeons](#3-dungeon-systems), collect loot and crafting materials, and return to their [Shop](#7-shop-system) on their personal island to craft, sell, and upgrade.  
