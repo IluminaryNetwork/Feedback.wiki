@@ -24,7 +24,7 @@ Players explore procedurally generated [Dungeons](#3-dungeon-systems), collect l
 ### 2.2 Starting Phase
 - Start in **Lobby**  
 - **Tutorial** introduces core systems  
-- Early dungeons are easy (Tutorial Districts)  
+- Early dungeons are easy (Tutorial District, no option to progress further)  
 - Goal: Sell to [Pius](#7-shop-system) to earn enough money to buy your own [Shop](#7-shop-system)  
 - Owning a [Shop](#7-shop-system) allows selling at better prices  
 - Owning a [Shop](#7-shop-system) unlocks access to the **real roguelite**
@@ -71,23 +71,27 @@ Players explore procedurally generated [Dungeons](#3-dungeon-systems), collect l
 - Mid-run shop using [Souls](#6-economy--resources)  
 - Sells instant-healing and [Room Rewards](#33-dungeon-room-rewards)  
 
+### 3.5 Mob Rewards
+- [Materials](#81-materials)
+- [Souls](#6-economy--resources)  
+
 ---
 
 ## 4. Combat Systems
 `🎯 Target: Enable build diversity and player expression, rewarding both experimentation and skillful combat.`
 
 ### 4.1 Weapons
-- There are several types: Dagger, Sword, Hammer/Axe, Bow, Gun, Staff  
+- There are several weapons: Dagger, Sword, Hammer/Axe, Bow, Gun, Staff  
 - Chosen pre-run  
-- **Melee:** weapons have different counter abilities and attack speeds  
-- **Ranged:** weapons have short teleport (in input direction) on left-click and different attack patterns  
+- **Melee weapons:** have different counter abilities and attack speeds  
+- **Ranged weapons:** have short teleport (in input direction) on left-click and different attack patterns  
 - Upgradeable with [Coins](#6-economy--resources) and [Materials](#81-materials) → adds [Rune](#92-runes) slots  
 
 ### 4.2 Armor
-- Types: Berserker, Iron, etc.  
+- There are several armors: Berserker, Guardian, etc.  
 - Unlocked via [Missions](#12-missions--achievements)  
-- Each has specific traits (e.g. 20% damage reduction, but -10% dealt damage, etc.)  
-- Armor is only a single piece (since armor should share a single [Rune](#92-runes) slot pool)
+- Each has a specific trait (e.g. 20% damage reduction, but -10% dealt damage, etc.)  
+- Armor is only a single piece (since armor should share a single [Rune](#92-runes) slot pool and be upgradable the same way as a weapon)
 
 ### 4.3 Blessing (Passive)
 - Temporary, found during [Run](#3-dungeon-systems)  
@@ -121,7 +125,7 @@ Players explore procedurally generated [Dungeons](#3-dungeon-systems), collect l
 
 | Currency | Use | Source | Persistence |
 |-----------|-----|--------|-------------|
-| **Coins** | Progression, [Shop-Upgrades](#77-shop-upgrades) | Selling [Materials](#81-materials), [Products](#82-products) | Persistent |
+| **Coins** | Equipment-Upgrades, [Shop-Upgrades](#77-shop-upgrades) etc. | Selling [Materials](#81-materials), [Products](#82-products) | Persistent |
 | **Souls** | In-run shop currency | Mobs, [Room Rewards](#33-dungeon-room-rewards) | Lost after run |
 | **Rubies** | Cosmetic unlocks | Vases, Chests, Raffle | Persistent |
 | **Tickets** | Raffle | Vases | Persistent |
@@ -197,12 +201,12 @@ Each player owns a personal island with a shop
 ### 8.1 Materials
 - No attributes (e.g. spider eye, iron bar)  
 - Used in [Workshop](#83-workshop)  
-- Found in [Dungeons](#3-dungeon-systems)  
+- Found in [Dungeons](#3-dungeon-systems) (dropped by mobs)
 
 ### 8.2 Products
 - Items with attributes (duration, quality, effects)  
 - Used for [Quests](#74-npc-quests) or sold for profit  
-- Crafted at [Workshop](#83-workshop) or found in chests  
+- Crafted at [Workshop](#83-workshop) or found in [Dungeons](#3-dungeon-systems) (chests)  
 
 ### 8.3 Workshop
 - Converts [Materials](#81-materials) → [Products](#82-products)  
@@ -266,8 +270,9 @@ Each player owns a personal island with a shop
   , +10% monster damage  
   , 7-minute limit per district  
   , Bosses gain abilities  
+  , and many more
 - **Personal Best** tracked per weapon type  
-- Killing for the first time on a DungeonPower™ grants [Rune Shards](#93-rune-shards)  
+- Killing a Boss[#5-bosses] for the first time on a DungeonPower™ grants [Rune Shards](#93-rune-shards)  
 - Lobby Leaderboards for DungeonPower™ & speedrun at given DungeonPower™  
 
 ---
