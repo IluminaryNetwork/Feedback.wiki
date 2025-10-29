@@ -67,6 +67,7 @@ Players explore procedurally generated [Dungeons](#3-dungeon-systems), collect l
 - Chests ([Materials](#81-materials) & [Products](#82-products))  
 - [Rubies](#6-economy--resources)  
 - [Artifacts](#94-artifacts) (rare)  
+
 **In run progressions:**  
 - [Souls](#6-economy--resources)    
 - Heart Container (+max HP for run)  
