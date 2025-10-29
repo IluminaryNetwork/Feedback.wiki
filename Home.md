@@ -92,14 +92,14 @@ Players explore procedurally generated [Dungeons](#3-dungeon-systems), collect l
 
 ### 4.1 Weapons
 - There are several weapons: Dagger, Sword, Hammer/Axe, Bow, Gun, Staff  
-- Chosen pre-run  
+- One of which is chosen pre-run  
 - **Melee weapons:** have different counter abilities and attack speeds  
 - **Ranged weapons:** have short teleport (in input direction) on left-click and different attack patterns  
 - Upgradeable with [Coins](#6-economy--resources) and [Materials](#81-materials) → adds [Rune](#92-runes) slots  
 
 ### 4.2 Armor
 - There are several armors: Berserker, Guardian, etc.  
-- Unlocked via [Missions](#12-missions--achievements)  
+- Unlocked via [Missions](#11-missions--achievements)  
 - Each has a specific trait (e.g. 20% damage reduction, but -10% dealt damage, etc.)  
 - Armor is only a single piece (since armor should share a single [Rune](#92-runes) slot pool and be upgradable the same way as a weapon)
 
@@ -131,7 +131,6 @@ Players explore procedurally generated [Dungeons](#3-dungeon-systems), collect l
 ---
 
 ## 6. Economy & Resources
-`🎯 Target: Establish a multi-layered economy balancing short-term (Souls), long-term (Coins), and cosmetic (Rubies) motivation.`
 
 | Currency | Use | Source | Persistence |
 |-----------|-----|--------|-------------|
@@ -187,7 +186,7 @@ Each player owns a personal island with a shop
   , More [NPC Quests](#74-npc-quests)  
   , Longer patience timers  
   , Boosts for certain [Products](#82-products)  
-- Found in [Dungeons](#3-dungeon-systems) or via [Missions](#12-missions--achievements)  
+- Found in [Dungeons](#3-dungeon-systems) or via [Missions](#11-missions--achievements)  
 
 ### 7.6 Customization
 - Build freely on island (not in shop cuboid, fixed shop footprint)  
@@ -257,6 +256,7 @@ Each player owns a personal island with a shop
 - Some exclusive to weapons/armor  
 - Require 1–4 sockets  
 - Upgradable (I → II → III) with [Rune Shards](#93-rune-shards)  
+- Unlocked via [Missions](#11-missions--achievements)  
 
 ### 9.3 Rune Shards
 - First boss defeat per [Dungeon Power](#10-dungeonpower) → Rune Shard  
