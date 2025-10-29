@@ -140,6 +140,7 @@ Players explore procedurally generated [Dungeons](#3-dungeon-systems), collect l
 | **Tickets** | Raffle | Vases | Persistent |
 
 **Scrap:** removed (legacy currency)  
+**Fame:** removed (no progression in terms of districts) 
 
 ### 6.1 Raffle
 - Uses [Tickets](#6-economy--resources)  
@@ -356,6 +357,7 @@ Each player owns a personal island with a shop
 `🎯 Target: Simplify gameplay by removing redundant or unused mechanics.`
 
 - **Scrap:** removed  
+- **Fame:** removed  
 - **Rings/Necklaces:** removed, slots used by other systems like  
   , **Spellbook** (active spells)  
   , **Artifact Pouch** (active [Artifacts](#94-artifacts))  
@@ -370,6 +372,8 @@ Each player owns a personal island with a shop
 - Selling time should never rely on AFK  
 - A single [Run](#3-dungeon-systems) shouldn’t yield excessive permanent progress (lucky run or playing with a max level friend)  
 - Enemy waves should be predesigned, not random  
+- Helmet slot used for cosmetics (incl. admin rewards)
+- Healing as run benefit for optional challenges (risk vs. reward)
 
 ---
 
