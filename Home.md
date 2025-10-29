@@ -65,10 +65,10 @@ Players explore procedurally generated [Dungeons](#3-dungeon-systems), collect l
 ### 3.3 Dungeon Room Rewards
 **Out of run progression:**  
 - Chests ([Materials](#81-materials) & [Products](#82-products))  
-- [Rubies] (#6-economy--resources)  
+- [Rubies](#6-economy--resources)  
 - [Artifacts](#94-artifacts) (rare)  
 **In run progressions:**  
-- [Souls] (#6-economy--resources)    
+- [Souls](#6-economy--resources)    
 - Heart Container (+max HP for run)  
 - Energy Container (+max energy for run)  
 - [Blessings](#43-blessing-passive)  
