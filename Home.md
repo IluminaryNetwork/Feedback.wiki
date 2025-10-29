@@ -374,7 +374,6 @@ Each player owns a personal island with a shop
 ---
 
 ## 18. TODO / Open Design Questions
-`🎯 Target: Identify open systems for upcoming design sprints.`
 
 - Visibility / Collection of room rewards?  
 - Definition of “room” in Pyramid district?  
