@@ -282,7 +282,7 @@ Each player owns a personal island with a shop
   , Bosses gain abilities  
   , and many more
 - **Personal Best** tracked per weapon type  
-- Killing a Boss[#5-bosses] for the first time on a DungeonPower™ grants [Rune Shards](#93-rune-shards)  
+- Killing a [Boss](#5-bosses) for the first time on a DungeonPower™ grants [Rune Shards](#93-rune-shards)  
 - Lobby Leaderboards for DungeonPower™ & speedrun at given DungeonPower™  
 
 ---
