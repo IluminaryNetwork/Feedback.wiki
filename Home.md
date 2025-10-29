@@ -63,19 +63,18 @@ Players explore procedurally generated [Dungeons](#3-dungeon-systems), collect l
 - Pyramid II  
 
 ### 3.3 Dungeon Room Rewards
-**To keep:**  
-- Chests (products)  
-- Rubies  
-- Artifacts (rare)  
-
-**Only for run:**  
-- Souls  
-- Heart Container (+max HP)  
-- Energy Container (+max energy)  
-- Spells  
-- Spell Upgrades  
-- Abilities  
-- Ability Upgrades  
+**Out of run progression:**  
+- Chests ([Materials](#81-materials) & [Products](#82-products))  
+- [Rubies] (#6-economy--resources)  
+- [Artifacts](#94-artifacts) (rare)  
+**In run progressions:**  
+- [Souls] (#6-economy--resources)    
+- Heart Container (+max HP for run)  
+- Energy Container (+max energy for run)  
+- [Blessings](#43-blessing-passive)  
+- [Blessing](#43-blessing-passive) Upgrades  
+- [Abilities](#44-abilities-active)  
+- [Ability](#44-abilities-active) Upgrades  
 
 ### 3.4 Dungeon Shop
 - Mid-run shop using [Souls](#6-economy--resources)  
