@@ -40,10 +40,10 @@ Angreifer tragen ein **abziehbares, gut sichtbares Tag-Tuch am Gürtel**.
 
 ### Angreifer dürfen
 
-✅ die gegnerische Spielfeldhälfte betreten,
-✅ den gegnerischen Safespace betreten,
-✅ die gegnerische Flagge aufnehmen,
-✅ die Flagge tragen,
+✅ die gegnerische Spielfeldhälfte betreten, 
+✅ den gegnerischen Safespace betreten, 
+✅ die gegnerische Flagge aufnehmen, 
+✅ die Flagge tragen, 
 ✅ die Flagge an andere Angreifer übergeben.
 
 ### Angreifer dürfen nicht
