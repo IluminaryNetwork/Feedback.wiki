@@ -1,7 +1,5 @@
 # 🚩 Capture the Flag
 
-### Spielziel: Erobert die gegnerische Flagge und bringt sie vollständig über die Mittellinie in eure eigene Spielfeldhälfte.
-
 ---
 
 # ⏱️ Spielablauf
@@ -42,16 +40,16 @@ Angreifer tragen ein **abziehbares, gut sichtbares Tag-Tuch am Gürtel**.
 
 ### Angreifer dürfen
 
-✅ die gegnerische Spielfeldhälfte betreten
-✅ den gegnerischen Safespace betreten
-✅ die gegnerische Flagge aufnehmen
-✅ die Flagge tragen
-✅ die Flagge an andere Angreifer übergeben
+✅ die gegnerische Spielfeldhälfte betreten,
+✅ den gegnerischen Safespace betreten,
+✅ die gegnerische Flagge aufnehmen,
+✅ die Flagge tragen,
+✅ die Flagge an andere Angreifer übergeben.
 
 ### Angreifer dürfen nicht
 
-❌ gegnerische Spieler taggen
-❌ die Flagge werfen
+❌ gegnerische Spieler taggen,
+❌ die Flagge werfen.
 
 ---
 
