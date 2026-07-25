@@ -1,245 +1,29 @@
-# Capture the Flag – Regelwerk
-
-## 1. Ziel des Spiels
-
-**Erobert die gegnerische Flagge!**
-
-Ein Team gewinnt die Runde, sobald es die gegnerische Flagge vollständig über die Mittellinie in die eigene Spielfeldhälfte gebracht hat.
-
-### Spielablauf
-
-1. Taktikbesprechung: 10 Minuten
-2. Spielzeit: 15 Minuten
-3. Pause und Abstimmung über eine mögliche Neuzusammenstellung der Teams
-
-Jeder Spieler erhält ein Walkie-Talkie für die Kommunikation innerhalb des Teams.
-
-Die Spielleitung gibt den Start, Zeitansagen und das Ende der Runde über die Walkie-Talkies bekannt.
-
----
-
-## 2. Teams und Rollen
-
-Es treten zwei Teams gegeneinander an.
-
-Jedes Team teilt seine Mitglieder selbstständig in zwei Rollen ein:
-
-### Angreifer
-
-Angreifer:
-
-* tragen ein gut sichtbares Tag-Tuch am Gürtel, ähnlich wie beim Flag Football; das Tuch muss leicht abziehbar sein,
-* dürfen die gegnerische Spielfeldhälfte betreten,
-* dürfen die gegnerische Flagge erobern,
-* dürfen die Flagge tragen und an andere Angreifer übergeben,
-* dürfen keine Gegner taggen.
-
-### Defender
-
-Defender:
-
-* tragen ein Leibchen,
-* dürfen Gegner in der eigenen Spielfeldhälfte taggen,
-* können selbst nicht getaggt werden,
-* dürfen die gegnerische Spielfeldhälfte nicht betreten.
-
----
-
-## 3. Taggen
-
-* Ein Spieler gilt als getaggt, sobald ein Defender dessen Tag-Tuch vollständig vom Gürtel abzieht.
-* Ein getaggter Spieler muss sofort zur eigenen Basis zurückkehren und sich dort ein neues Tag holen.
-* Anschließend darf er wieder normal am Spiel teilnehmen.
-* Defender dürfen abgezogene gegnerische Tags behalten und an ihrem eigenen Gürtel befestigen.
-* Gesammelte Tags können im Shop gegen Upgrades eingetauscht werden.
-* Jeder Spieler darf höchstens **zwei fremde Tags gleichzeitig** tragen.
-* Wer bereits zwei fremde Tags trägt, darf keine weiteren Spielaktionen ausführen. Dazu zählen beispielsweise das Taggen eines Gegners oder das Aufnehmen der Flagge.
-* Zunächst muss mindestens ein Tag an ein Teammitglied übergeben oder im Shop abgegeben werden.
-
-### Lebenszyklus eines Tags
-
-Beispiel anhand eines roten Angreifers und eines blauen Defenders:
-
-1. Ein rotes Tag befindet sich am Gürtel eines roten Angreifers.
-2. Ein blauer Defender zieht das rote Tag ab und behält es.
-3. Spätestens nachdem der blaue Defender zwei Tags gesammelt hat, muss er die roten Tags im Shop abgeben oder weitergeben.
-4. Der rote Angreifer holt sich in seiner Basis ein neues rotes Tag.
-5. Bevor der Vorrat an roten Tags in der Basis aufgebraucht ist, holt ein roter Defender die roten Tags aus dem Shop ab und bringt sie zurück in die rote Basis.
-
-**Wichtig:** Nur Defender dürfen eigene Tags aus dem Shop abholen. Abgeben darf sie jeder Spieler.
-
----
-
-## 4. Die Flagge
-
-Zu Beginn der Runde steht jede Flagge an einem festen, von der Spielleitung bestimmten Ort.
-
-### Regeln für die eigene Flagge
-
-Die eigene Flagge:
-
-* muss jederzeit offen sichtbar sein,
-* muss direkt auf dem Boden stehen,
-* darf nicht versteckt werden,
-* darf nicht verschoben werden.
-
-Nur Angreifer dürfen die gegnerische Flagge tragen.
-
-### Erlaubter Umgang mit der Flagge
-
-Die Flagge darf:
-
-* getragen werden,
-* direkt von Hand zu Hand an einen anderen Angreifer übergeben werden.
-
-Die Flagge darf nicht:
-
-* geworfen werden,
-* getreten werden,
-* versteckt werden,
-* aus dem Spielfeld gebracht werden.
-
-### Safespace
-
-Um jede Flagge befindet sich ein markierter Safespace mit einem Radius von ungefähr **drei Metern**.
-
-Angreifer dürfen:
-
-* den gegnerischen Safespace betreten,
-* sich dort unbegrenzt lange aufhalten,
-* die Flagge aufnehmen.
-
-Defender dürfen den Safespace um ihre eigene Flagge niemals betreten.
-
-### Taggen eines Flaggenträgers
-
-Wird ein Spieler getaggt, während er die Flagge trägt, muss er:
-
-1. die Flagge sofort an der Stelle des Tags in den Boden stecken,
-2. die Flagge dort stehen lassen und darf sie nicht weiterbewegen,
-3. dafür sorgen, dass die Markierung des Safespaces zur neuen Position der Flagge versetzt wird,
-4. zur eigenen Basis zurückkehren und sich dort ein neues Tag holen.
-
-Die Flagge bleibt an ihrer neuen Position und wird nicht an ihren ursprünglichen Standort zurückgebracht.
-
-**Wichtig:** Solange der Safespace noch nicht an die neue Flaggenposition versetzt wurde, existiert vorübergehend kein Safespace. Defender dürfen sich in dieser Zeit direkt bei der Flagge aufhalten.
-
----
-
-## 5. Der Shop
-
-Im Shop können gegnerische Tags abgegeben werden.
-
-Ein abgegebenes Tag kann:
-
-* direkt zum Kauf eines Upgrades verwendet werden oder
-* auf das Teamkonto eingezahlt werden.
-
-Jeder Spieler darf Tags abgeben und Upgrades kaufen.
-
-Nach der Abgabe gelangt das Tag in den Rückgabebereich des ursprünglichen Teams.
-
-Die eigenen Tags müssen regelmäßig aus dem Shop zurück zur eigenen Basis gebracht werden, damit dort ausreichend Nachschub für getaggte Spieler vorhanden ist.
-
-**Wichtig:** Nur Defender dürfen eigene Tags aus dem Shop abholen.
-
-### Upgrades
-
-Alle Upgrades gelten ausschließlich für die aktuelle Runde.
-
-Das Teamguthaben im Shop wird nach jeder Runde zurückgesetzt.
-
-#### Defender-Fernangriff
-
-**Preis: 3 Tags**
-
-Ein Defender erhält einen Schaumstoffball, den er in einer verschließbaren Bauchtasche trägt.
-
-Zu Beginn muss sich der Ball vollständig in der geschlossenen Tasche befinden.
-
-Sobald die Tasche geöffnet wird:
-
-* darf sich der Defender nicht mehr von der Stelle bewegen.
-
-Sobald der Ball geworfen wurde:
-
-* darf der Defender keine Gegner mehr taggen, bis sich der Ball wieder in der geschlossenen Bauchtasche befindet.
-
-Ein Treffer mit dem Schaumstoffball zählt als erfolgreicher Tag.
-
----
-
-## 6. Rundenende
-
-Eine Runde dauert maximal **15 Minuten**.
-
-Die Runde endet sofort, sobald:
-
-* ein Team die gegnerische Flagge vollständig in die eigene Spielfeldhälfte gebracht hat oder
-* das Zeitlimit abgelaufen ist.
-
-Wurde innerhalb des Zeitlimits keine Flagge erobert, endet die Runde unentschieden.
-
-Die Anzahl der gesammelten Tags, gekaufte Upgrades und das verbleibende Teamguthaben haben keinen Einfluss auf das Ergebnis.
-
----
-
-## 7. Nach jeder Runde
-
-Nach jeder Runde:
-
-1. machen wir eine Pause,
-2. besprechen wir offene Fragen,
-3. stimmen alle Spieler kurz und geheim darüber ab, ob:
-
-   * die bisherigen Teams beibehalten oder
-   * die Teams neu gemischt werden sollen.
-
----
-
-## 8. Sicherheit
-
-Bitte passt aufeinander auf.
-
-Folgendes ist nicht erlaubt:
-
-* Schubsen,
-* Festhalten,
-* Tackling,
-* Würfe auf den Kopf.
-
-Bei einer Gefahrensituation oder Verletzung ruft laut:
-
-**„Stopp, Spiel!“**
-
-Das Spiel wird daraufhin sofort unterbrochen.
-
----
-
-## 9. Goldene Regeln
-
-Wir haben viel Zeit und Mühe investiert, um ein möglichst spannendes und unterhaltsames Spiel zu entwickeln.
-
-Trotzdem haben wir vermutlich nicht alle möglichen Situationen und Sonderfälle bedacht.
-
-Deshalb bitten wir euch:
-
-**Seid fair und versucht nicht, die Regeln gezielt auszutricksen.**
-
-Die Spielleitung behält sich vor, einzelne Regeln vor Beginn einer Runde anzupassen. Änderungen werden allen Spielern vor dem Start der jeweiligen Runde mitgeteilt.
-
----
-
-# Kurzzusammenfassung
-
-Das Ziel des Spiels besteht darin, die gegnerische Flagge über die Mittellinie in die eigene Spielfeldhälfte zu bringen.
-
-Jedes Team teilt seine Spieler in Angreifer und Defender ein. Angreifer dürfen die gegnerische Spielfeldhälfte betreten und die Flagge erobern, aber keine Gegner taggen. Defender dürfen ausschließlich in ihrer eigenen Spielfeldhälfte bleiben und dort die Tags gegnerischer Angreifer abziehen.
-
-Wer getaggt wird, muss sofort zur eigenen Basis zurückkehren und sich dort ein neues Tag holen. Abgezogene gegnerische Tags können im Shop gegen Upgrades eingetauscht oder auf das Teamkonto eingezahlt werden. Jeder Spieler darf höchstens zwei fremde Tags gleichzeitig tragen.
-
-Um jede Flagge befindet sich ein Safespace, den die Defender des verteidigenden Teams nicht betreten dürfen. Wird ein Flaggenträger getaggt, bleibt die Flagge an dieser Stelle stehen und der Safespace wird an die neue Position versetzt.
-
-Eine Runde dauert maximal 15 Minuten. Es gewinnt das Team, das die gegnerische Flagge zuerst vollständig in die eigene Spielfeldhälfte bringt.
-
-Denkt an die Sicherheitsregeln: Kein Schubsen, kein Festhalten, kein Tackling und keine Würfe auf den Kopf. Bei einer Gefahrensituation oder Verletzung ruft sofort: **„Stopp, Spiel!“**
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h1>🚩 Capture the Flag</h1><h2>Offizielles Regelwerk</h2><blockquote><p><strong>Spielziel:</strong> Erobert die gegnerische Flagge und bringt sie vollständig über die Mittellinie in eure eigene Spielfeldhälfte.</p></blockquote><pre><code class="language-text">GEWINNBEDINGUNG
+
+Gegnerische Flagge vollständig
+über die Mittellinie bringen.
+</code></pre><hr><h1>⏱️ Spielablauf</h1>
+Phase | Dauer
+-- | --
+🧠 Taktikbesprechung | 10 Minuten
+🚩 Spielrunde | 15 Minuten
+☕ Pause und Abstimmung | nach jeder Runde
+
+<hr><h2>Rückgabe eigener Tags</h2><p>Nach der Abgabe kommt ein Tag in den Rückgabebereich seines ursprünglichen Teams.</p><p>Eigene Tags müssen regelmäßig zurück zur eigenen Basis gebracht werden, damit dort genügend Nachschub für getaggte Spieler vorhanden ist.</p><blockquote><p>⚠️ <strong>Nur Defender dürfen eigene Tags aus dem Shop abholen.</strong></p></blockquote><hr><h1>8. ⬆️ Upgrades</h1><p>Alle Upgrades gelten ausschließlich für die <strong>aktuelle Runde</strong>.</p><p>Nach jeder Runde werden zurückgesetzt:</p><ul><li><p>alle gekauften Upgrades,</p></li><li><p>das verbleibende Teamguthaben,</p></li><li><p>alle nicht ausgegebenen Shop-Guthaben.</p></li></ul><hr><h2>🎯 Upgrade: Defender-Fernangriff</h2><pre><code class="language-text">PREIS: 3 TAGS
+</code></pre><p>Ein Defender erhält:</p><ul><li><p>einen Schaumstoffball,</p></li><li><p>eine verschließbare Bauchtasche.</p></li></ul><p>Zu Beginn muss sich der Ball vollständig in der <strong>geschlossenen Bauchtasche</strong> befinden.</p><hr><h3>Sobald die Tasche geöffnet wird</h3><p>Der Defender:</p><p>❌ darf nicht mehr laufen<br>❌ darf seine Position nicht verändern</p><p>Er darf sich erst wieder bewegen, nachdem der Ball zurück in der geschlossenen Tasche ist.</p><hr><h3>Sobald der Ball geworfen wurde</h3><p>Der Defender:</p><p>❌ darf keine Gegner mit der Hand taggen</p><p>Dieses Verbot gilt, bis sich der Ball wieder vollständig in der geschlossenen Bauchtasche befindet.</p><hr><h3>Trefferregel</h3><p>Ein direkter Treffer mit dem Schaumstoffball zählt als erfolgreicher Tag.</p><p>Der getroffene Angreifer muss anschließend zur eigenen Basis zurückkehren und sich dort ein neues Tag holen.</p><blockquote><p>🛑 <strong>Kopftreffer sind nicht erlaubt.</strong></p></blockquote><hr><h1>9. ⏳ Rundenende</h1><p>Eine Runde dauert maximal:</p><pre><code class="language-text">15 MINUTEN
+</code></pre><p>Die Runde endet sofort, wenn:</p><p>✅ ein Team die gegnerische Flagge vollständig in die eigene Spielfeldhälfte bringt</p><p>oder</p><p>✅ das Zeitlimit abläuft</p><hr><h2>Unentschieden</h2><p>Wurde innerhalb der Spielzeit keine Flagge erobert, endet die Runde unentschieden.</p><p>Folgende Dinge entscheiden <strong>kein Unentschieden</strong>:</p><ul><li><p>Anzahl der gesammelten Tags,</p></li><li><p>gekaufte Upgrades,</p></li><li><p>verbleibendes Teamguthaben,</p></li><li><p>Position der Flaggen,</p></li><li><p>Anzahl der getaggten Spieler.</p></li></ul><hr><h1>10. 🔄 Nach jeder Runde</h1><p>Nach jeder Runde:</p><ol><li><p>machen wir eine Pause,</p></li><li><p>besprechen wir offene Fragen,</p></li><li><p>klären wir mögliche Regelsituationen,</p></li><li><p>stimmen alle Spieler kurz und geheim ab.</p></li></ol><p>Zur Auswahl stehen:</p><ul><li><p><strong>Teams beibehalten</strong></p></li><li><p><strong>Teams neu mischen</strong></p></li></ul><hr><h1>11. 🦺 Sicherheit</h1><h2>Bitte passt aufeinander auf</h2><p>Folgendes ist während des Spiels nicht erlaubt:</p><p>❌ Schubsen<br>❌ Festhalten<br>❌ Tackling<br>❌ absichtliches Blockieren mit dem Körper<br>❌ Würfe auf den Kopf<br>❌ gefährliche oder rücksichtslose Aktionen</p><hr><h2>Spielunterbrechung</h2><p>Bei einer Gefahrensituation oder Verletzung ruft laut:</p><pre><code class="language-text">STOPP SPIEL!
+</code></pre><p>Sobald dieser Ruf ertönt:</p><ol><li><p>endet jede Spielaktion sofort,</p></li><li><p>bleibt die Flagge an ihrer aktuellen Position,</p></li><li><p>bleiben alle Spieler stehen,</p></li><li><p>wartet jeder auf die Anweisungen der Spielleitung.</p></li></ol><blockquote><p>🛑 <strong>„Stopp Spiel!“ hat immer Vorrang vor allen anderen Regeln.</strong></p></blockquote><hr><h1>12. ⭐ Goldene Regeln</h1><p>Wir haben viel Zeit und Mühe investiert, um ein möglichst spannendes und unterhaltsames Spiel zu entwickeln.</p><p>Trotzdem haben wir vermutlich nicht alle möglichen Situationen und Sonderfälle bedacht.</p><p>Deshalb gilt:</p><pre><code class="language-text">SEID FAIR.
+
+SPIELT MITEINANDER.
+
+NUTZT KEINE REGELLÜCKEN ABSICHTLICH AUS.
+</code></pre><p>Die Spielleitung entscheidet bei unklaren Situationen und darf einzelne Regeln vor Beginn einer Runde anpassen.</p><p>Regeländerungen werden allen Spielern vor dem Start der jeweiligen Runde mitgeteilt.</p><hr><h1>📌 Kurzzusammenfassung</h1><h2>Ziel</h2><p>Bringt die gegnerische Flagge vollständig über die Mittellinie in eure eigene Spielfeldhälfte.</p><h2>Angreifer</h2><ul><li><p>dürfen in die gegnerische Spielfeldhälfte,</p></li><li><p>dürfen die Flagge erobern und tragen,</p></li><li><p>können getaggt werden,</p></li><li><p>dürfen selbst niemanden taggen.</p></li></ul><h2>Defender</h2><ul><li><p>bleiben in der eigenen Spielfeldhälfte,</p></li><li><p>taggen gegnerische Angreifer,</p></li><li><p>können selbst nicht getaggt werden,</p></li><li><p>dürfen den eigenen Safespace nicht betreten.</p></li></ul><h2>Tags</h2><ul><li><p>Getaggte Spieler kehren sofort zur eigenen Basis zurück.</p></li><li><p>Fremde Tags können im Shop abgegeben werden.</p></li><li><p>Jeder Spieler darf höchstens zwei fremde Tags tragen.</p></li><li><p>Nur Defender dürfen eigene Tags aus dem Shop abholen.</p></li></ul><h2>Flagge und Safespace</h2><ul><li><p>Nur Angreifer dürfen die Flagge tragen.</p></li><li><p>Defender dürfen den Safespace um ihre eigene Flagge nicht betreten.</p></li><li><p>Wird ein Flaggenträger getaggt, bleibt die Flagge an der Stelle des Tags.</p></li><li><p>Der Safespace wird anschließend an die neue Flaggenposition versetzt.</p></li></ul><h2>Spieldauer</h2><ul><li><p>Eine Runde dauert maximal 15 Minuten.</p></li><li><p>Ohne eroberte Flagge endet die Runde unentschieden.</p></li></ul><h2>Sicherheit</h2><pre><code class="language-text">KEIN SCHUBSEN.
+KEIN FESTHALTEN.
+KEIN TACKLING.
+KEINE KOPFWÜRFE.
+</code></pre><p>Bei Gefahr oder Verletzungen:</p><pre><code class="language-text">STOPP SPIEL!
+</code></pre></body></html><!--EndFragment-->
+</body>
+</html>
