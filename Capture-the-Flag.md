@@ -6,9 +6,9 @@
 
 | Phase                  |            Dauer |
 | ---------------------- | ---------------: |
-| 🧠 Taktikbesprechung   |       10 Minuten |
-| 🚩 Spielrunde          |       15 Minuten |
-| ☕ Pause und Abstimmung | nach jeder Runde |
+| Taktikbesprechung   |       10 Minuten |
+| Spielrunde          |       15 Minuten |
+| Pause und Abstimmung | nach jeder Runde |
 
 Jeder Spieler erhält ein **Walkie-Talkie** für die Kommunikation innerhalb des Teams.
 Über die Walkie-Talkies wird auch der **Spielstart** und das **Rundenende** bekannt gegeben.
@@ -119,7 +119,7 @@ Berührungen allein zählen nicht als Tag.
 Ein getaggter Spieler muss direkt zur eigenen Basis zurückkehren und sich dort ein neues Tag holen. <br>
 Anschließend darf der Spieler wieder normal am Spiel teilnehmen.
 
-> ⚠️ Der Spieler darf auf dem Weg zur Basis weder die Flagge aufnehmen noch andere Spielaktionen ausführen (z.B. den Shop verwenden).
+> Der Spieler darf auf dem Weg zur Basis weder die Flagge aufnehmen noch andere Spielaktionen ausführen (z.B. den Shop verwenden).
 
 ---
 
@@ -226,7 +226,7 @@ Defender dürfen den Safespace:
 
 ---
 
-> 🚩 **Die Flagge bleibt an ihrer neuen Position.**
+> **Die Flagge bleibt an ihrer neuen Position.**
 > Sie wird nicht an ihren ursprünglichen Standort zurückgebracht.
 
 > Solange die Safespace-Markierung noch nicht vollständig an die neue Flaggenposition versetzt wurde, existiert vorübergehend **kein Safespace**.
@@ -260,7 +260,7 @@ Nach der Abgabe kommt ein Tag in den Rückgabebereich seines ursprünglichen Tea
 
 Eigene Tags müssen regelmäßig zurück zur eigenen Basis gebracht werden, damit dort genügend Nachschub für getaggte Spieler vorhanden ist.
 
-> ⚠️ **Nur Defender dürfen eigene Tags aus dem Shop abholen.**
+> **Nur Defender dürfen eigene Tags aus dem Shop abholen.**
 
 ---
 
@@ -270,11 +270,7 @@ Alle Upgrades / Guthaben gelten ausschließlich für die **aktuelle Runde**.
 
 ---
 
-## 🎯 Upgrade: Defender-Fernangriff
-
-```text
-PREIS: 3 TAGS
-```
+## 🎯 Upgrade: Defender-Fernangriff (Preis: 3 Tags)
 
 Ein Defender erhält einen Schaumstoffball in einer verschließbaren Bauchtasche. <br>
 Ein Treffer mit dem Schaumstoffball zählt als erfolgreicher Tag.
