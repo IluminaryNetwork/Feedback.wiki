@@ -39,9 +39,9 @@ Bringt die gegnerische Flagge vollständig über die Mittellinie in eure eigene 
 
 * Getaggte Spieler müssen sich in der eigenen Basis ein neues Tag holen.
 * Wird ein Flaggenträger getaggt, bleibt die Flagge an der Stelle des Tags.
-* Fremde Tags können im Shop abgegeben werden.
-* Jeder Spieler darf höchstens zwei fremde Tags tragen.
-* Nur Defender dürfen eigene Tags aus dem Shop abholen.
+* Jeder kann fremde Tags im Shop gegen Upgrades eingetauschen.
+* Jeder darf höchstens zwei fremde Tags tragen.
+* Nur Defender dürfen eigene Tags aus dem Shop ABHOLEN.
 
 ## Spieldauer
 
