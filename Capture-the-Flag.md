@@ -33,7 +33,7 @@ Bringt die gegnerische Flagge vollständig über die Mittellinie in eure eigene 
 * bleiben in der eigenen Spielfeldhälfte,
 * taggen gegnerische Angreifer,
 * können selbst nicht getaggt werden,
-* dürfen den eigenen Safespace nicht betreten.
+* dürfen den Flaggen-Safespace nicht betreten.
 
 ## Tags
 
