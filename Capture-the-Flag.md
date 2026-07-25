@@ -41,10 +41,10 @@ Angreifer tragen ein **abziehbares, gut sichtbares Tag-Tuch am Gürtel**.
 ### Angreifer dürfen
 
 ✅ die gegnerische Spielfeldhälfte betreten <br>
-✅ den gegnerischen Safespace betreten <br>
+✅ den Flaggen-Safespace betreten <br>
 ✅ die gegnerische Flagge aufnehmen <br>
-✅ die Flagge tragen <br>
-✅ die Flagge an andere Angreifer übergeben
+✅ die gegnerische Flagge tragen <br>
+✅ die gegnerische Flagge an andere Angreifer übergeben
 
 ### Angreifer dürfen nicht
 
@@ -75,14 +75,14 @@ Defender tragen ein **Leibchen**.
 
 ## Wann gilt ein Spieler als getaggt?
 
-Ein Angreifer gilt als getaggt, sobald ein Defender dessen Tag-Tuch **vollständig vom Gürtel abgezogen** hat.
+Ein Angreifer gilt als getaggt, sobald ein Defender dessen Tag-Tuch **vollständig vom Gürtel abgezogen** hat. <br>
 Berührungen allein zählen nicht als Tag.
 
 ---
 
 ## Was passiert nach einem Tag?
 
-Ein getaggter Spieler muss direkt zur eigenen Basis zurückkehren und sich dort ein neues Tag holen.
+Ein getaggter Spieler muss direkt zur eigenen Basis zurückkehren und sich dort ein neues Tag holen. <br>
 Anschließend darf der Spieler wieder normal am Spiel teilnehmen.
 
 > ⚠️ Der Spieler darf auf dem Weg zur Basis weder die Flagge aufnehmen noch andere Spielaktionen ausführen (z.B. den Shop verwenden).
