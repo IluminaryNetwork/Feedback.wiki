@@ -77,7 +77,6 @@ Angreifer tragen ein **abziehbares, gut sichtbares Tag-Tuch am Gürtel**.
 
 ✅ die gegnerische Spielfeldhälfte betreten <br>
 ✅ den Flaggen-Safespace betreten <br>
-✅ die gegnerische Flagge aufnehmen <br>
 ✅ die gegnerische Flagge tragen <br>
 ✅ die gegnerische Flagge an andere Angreifer übergeben
 
@@ -222,9 +221,8 @@ Defender dürfen den Safespace:
 # 6. 🚩 Getaggter Flaggenträger
 
 1. steckt die Flagge sofort am Ort des Tags in den Boden,
-2. bewegt die Flagge nicht weiter,
-3. bewegt den Safespace zur neuen Flaggenposition
-4. kehrt zur eigenen Basis zurück (um sich ein neues Tag zu holen).
+2. bewegt den Safespace zur neuen Flaggenposition
+3. kehrt zur eigenen Basis zurück (um sich ein neues Tag zu holen).
 
 ---
 
@@ -278,7 +276,7 @@ Alle Upgrades / Guthaben gelten ausschließlich für die **aktuelle Runde**.
 PREIS: 3 TAGS
 ```
 
-Ein Defender erhält einen Schaumstoffball in einer verschließbaren Bauchtasche.
+Ein Defender erhält einen Schaumstoffball in einer verschließbaren Bauchtasche. <br>
 Ein Treffer mit dem Schaumstoffball zählt als erfolgreicher Tag.
 
 Zu Beginn muss sich der Ball vollständig in der **geschlossenen Bauchtasche** befinden.
@@ -325,9 +323,9 @@ Nach jeder Runde:
 
 ---
 
-Bei Gefahr oder Verletzungen ruft:
+Bei Gefahr oder Verletzungen ruft laut:
 
-**„Stopp Spiel!“**
+**„Stopp, Stopp!“**
 
 Das Spiel ist damit sofort unterbrochen.
 
