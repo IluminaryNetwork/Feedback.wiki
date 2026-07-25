@@ -154,7 +154,7 @@ Der Spieler muss zunächst mindestens ein Tag:
 
 ---
 
-## 🔄 Lebenszyklus eines Tags
+## Lebenszyklus eines Tags
 
 1. Ein roter Angreifer trägt ein rotes Tag.
 2. Ein blauer Defender zieht das rote Tag ab.
