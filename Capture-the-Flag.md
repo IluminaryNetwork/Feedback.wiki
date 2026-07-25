@@ -15,6 +15,41 @@ Jeder Spieler erhält ein **Walkie-Talkie** für die Kommunikation innerhalb des
 
 ---
 
+# 📌 TLDR: Kurzzusammenfassung
+
+## Ziel
+
+Bringt die gegnerische Flagge vollständig über die Mittellinie in eure eigene Spielfeldhälfte.
+
+## Angreifer
+
+* dürfen in die gegnerische Spielfeldhälfte,
+* dürfen die Flagge erobern und tragen,
+* können getaggt werden,
+* dürfen selbst niemanden taggen.
+
+## Defender
+
+* bleiben in der eigenen Spielfeldhälfte,
+* taggen gegnerische Angreifer,
+* können selbst nicht getaggt werden,
+* dürfen den eigenen Safespace nicht betreten.
+
+## Tags
+
+* Getaggte Spieler müssen sich in der eigenen Basis ein neues Tag holen.
+* Wird ein Flaggenträger getaggt, bleibt die Flagge an der Stelle des Tags.
+* Fremde Tags können im Shop abgegeben werden.
+* Jeder Spieler darf höchstens zwei fremde Tags tragen.
+* Nur Defender dürfen eigene Tags aus dem Shop abholen.
+
+## Spieldauer
+
+* Eine Runde dauert maximal 15 Minuten.
+* Ohne eroberte Flagge endet die Runde unentschieden.
+
+---
+
 # 1. 🎯 Ziel des Spiels
 
 Ein Team gewinnt die Runde, sobald es die gegnerische Flagge **über die Mittellinie** in die eigene Spielfeldhälfte gebracht hat.
@@ -126,10 +161,10 @@ Der Spieler muss zunächst mindestens ein Tag:
 2. Ein blauer Defender zieht das rote Tag ab.
 3. Der blaue Defender behält das rote Tag.
 4. Der rote Angreifer kehrt zur roten Basis zurück und nimmt dort ein neues rotes Tag.
-5. Das erbeutete rote Tag wird bom blauen Defender im Shop abgegeben.
+5. Das erbeutete rote Tag wird vom blauen Defender im Shop abgegeben.
 6. Ein roter Defender holt rote Tags später aus dem Shop ab und bringt sie zurück zur roten Basis.
 
-Jeder darf Tags im Shop **abgeben**.
+Jeder darf Tags im Shop **abgeben**. <br>
 Nur Defender dürfen eigene Tags aus dem Shop **abholen**.
 
 ---
@@ -157,13 +192,13 @@ Defender dürfen Flaggen nicht aufnehmen, tragen oder versetzen.
 
 Die Flagge darf:
 
-✅ getragen werden
+✅ getragen werden <br>
 ✅ direkt von Hand zu Hand übergeben werden
 
 Die Flagge darf nicht:
 
-❌ geworfen werden
-❌ versteckt werden
+❌ geworfen werden <br>
+❌ versteckt werden <br>
 ❌ außerhalb des Spielfelds gebracht werden
 
 ---
@@ -174,9 +209,9 @@ Um jede Flagge befindet sich ein markierter Safespace mit einem Radius von ungef
 
 Angreifer dürfen:
 
-✅ den gegnerischen Safespace betreten
-✅ sich dort unbegrenzt lange aufhalten
-✅ die gegnerische Flagge aufnehmen
+✅ den gegnerischen Safespace betreten <br>
+✅ sich dort unbegrenzt lange aufhalten <br>
+✅ die gegnerische Flagge aufnehmen <br>
 
 Defender dürfen den Safespace:
 
@@ -248,10 +283,10 @@ Ein Treffer mit dem Schaumstoffball zählt als erfolgreicher Tag.
 
 Zu Beginn muss sich der Ball vollständig in der **geschlossenen Bauchtasche** befinden.
 
-Sobald die Tasche geöffnet wird:
+Sobald die Tasche geöffnet wird: <br>
 ❌ darf man nicht mehr laufen
 
-Sobald der Ball geworfen wurde:
+Sobald der Ball geworfen wurde: <br>
 ❌ darf man nicht mehr taggen bis der Ball wieder in der Tasche ist
 
 ---
@@ -284,8 +319,8 @@ Nach jeder Runde:
 
 ## Bitte passt aufeinander auf
 
-❌ Schubsen
-❌ Festhalten
+❌ Schubsen <br>
+❌ Festhalten <br>
 ❌ Würfe auf den Kopf
 
 ---
@@ -305,46 +340,7 @@ Wir haben viel Zeit und Mühe investiert, um ein möglichst spannendes und unter
 Trotzdem haben wir vermutlich nicht alle möglichen Situationen und Sonderfälle bedacht.
 
 Deshalb gilt:
-
-```text
-SEID FAIR.
-
-OUTSMARTET / TRICKST KEINE REGELN AUS.
-```
+1. seid fair
+2. trickst nicht um die Regeln herum
 
 Wir behalten uns vor sämtliche Regeln vor einzelnen Runden anzupassen.
-
----
-
-# 📌 Kurzzusammenfassung
-
-## Ziel
-
-Bringt die gegnerische Flagge vollständig über die Mittellinie in eure eigene Spielfeldhälfte.
-
-## Angreifer
-
-* dürfen in die gegnerische Spielfeldhälfte,
-* dürfen die Flagge erobern und tragen,
-* können getaggt werden,
-* dürfen selbst niemanden taggen.
-
-## Defender
-
-* bleiben in der eigenen Spielfeldhälfte,
-* taggen gegnerische Angreifer,
-* können selbst nicht getaggt werden,
-* dürfen den eigenen Safespace nicht betreten.
-
-## Tags
-
-* Getaggte Spieler müssen sich in der eigenen Basis ein neues Tag holen.
-* Wird ein Flaggenträger getaggt, bleibt die Flagge an der Stelle des Tags.
-* Fremde Tags können im Shop abgegeben werden.
-* Jeder Spieler darf höchstens zwei fremde Tags tragen.
-* Nur Defender dürfen eigene Tags aus dem Shop abholen.
-
-## Spieldauer
-
-* Eine Runde dauert maximal 15 Minuten.
-* Ohne eroberte Flagge endet die Runde unentschieden.
