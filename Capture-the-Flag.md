@@ -41,14 +41,14 @@ Angreifer tragen ein **abziehbares, gut sichtbares Tag-Tuch am Gürtel**.
 ### Angreifer dürfen
 
 ✅ die gegnerische Spielfeldhälfte betreten <br>
-✅ den gegnerischen Safespace betreten
-✅ die gegnerische Flagge aufnehmen
-✅ die Flagge tragen
+✅ den gegnerischen Safespace betreten <br>
+✅ die gegnerische Flagge aufnehmen <br>
+✅ die Flagge tragen <br>
 ✅ die Flagge an andere Angreifer übergeben
 
 ### Angreifer dürfen nicht
 
-❌ gegnerische Spieler taggen
+❌ gegnerische Spieler taggen <br>
 ❌ die Flagge werfen
 
 ---
@@ -59,12 +59,12 @@ Defender tragen ein **Leibchen**.
 
 ### Defender dürfen
 
-✅ Gegner in der eigenen Spielfeldhälfte taggen
+✅ Gegner in der eigenen Spielfeldhälfte taggen <br>
 ✅ abgezogene gegnerische Tags behalten
 
 ### Defender dürfen nicht
 
-❌ die gegnerische Spielfeldhälfte betreten
+❌ die gegnerische Spielfeldhälfte betreten <br>
 ❌ den Safespace um die eigene Flagge betreten
 
 > 🛡️ **Defender können nicht getaggt werden.**
@@ -140,13 +140,13 @@ Zu Beginn jeder Runde steht jede Flagge an einem festen, von der Spielleitung be
 
 Die eigene Flagge:
 
-✅ muss jederzeit offen sichtbar sein
-✅ muss direkt auf dem Boden stehen
+✅ muss jederzeit offen sichtbar sein <br>
+✅ muss direkt auf dem Boden stehen <br>
 
 Die eigene Flagge:
 
-❌ darf nicht versteckt werden
-❌ darf nicht verschoben werden
+❌ darf nicht versteckt werden <br>
+❌ darf nicht verschoben werden <br>
 ❌ darf nicht bewacht werden, indem der Safespace betreten wird
 
 ---
